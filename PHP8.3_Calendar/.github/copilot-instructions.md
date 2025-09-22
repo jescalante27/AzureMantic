@@ -1,0 +1,5 @@
+- Proyecto: Agenda de Eventos en PHP 8.3
+- Descripción: Página web para agendar y mostrar eventos usando PHP y almacenamiento en sesión.
+- Requisitos: PHP 8.3+, navegador web
+- Uso: Ejecuta `php -S localhost:8080 -t .` y accede a `http://localhost:8080`
+- Documentación: Ver README.md para instrucciones y detalles.
